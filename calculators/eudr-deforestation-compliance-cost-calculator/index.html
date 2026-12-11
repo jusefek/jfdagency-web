@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EUDR Deforestation Compliance Cost Calculator (2026) | JFD Agency</title>
+  <meta name="description" content="Estimate EU Deforestation Regulation (EU 2023/1115) compliance costs: geolocation polygons, TRACES NT Due Diligence Statements, and supplier verification." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jfdagency.com/calculators/eudr-deforestation-compliance-cost-calculator/" />
+  <meta property="og:title" content="EUDR Deforestation Compliance Cost Calculator (2026) | JFD Agency" />
+  <meta property="og:description" content="Estimate EU Deforestation Regulation (EU 2023/1115) compliance costs: geolocation polygons, TRACES NT Due Diligence Statements, and supplier verification." />
+  <meta property="og:url" content="https://jfdagency.com/calculators/eudr-deforestation-compliance-cost-calculator/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="EUDR Deforestation Compliance Cost Calculator (2026) | JFD Agency" />
+  <meta name="twitter:description" content="Estimate EU Deforestation Regulation (EU 2023/1115) compliance costs: geolocation polygons, TRACES NT Due Diligence Statements, and supplier verification." />
+  <link rel="stylesheet" href="/calculators/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"EUDR (EU Deforestation Regulation) Compliance Cost Calculator","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://jfdagency.com/calculators/eudr-deforestation-compliance-cost-calculator/","dateModified":"2026-11-30","description":"Estimate EU Deforestation Regulation (EU 2023/1115) compliance costs: geolocation polygons, TRACES NT Due Diligence Statements, and supplier verification.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"provider":{"@type":"Organization","name":"JFD Agency","url":"https://jfdagency.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which products are covered by the EU Deforestation Regulation (EUDR)?","acceptedAnswer":{"@type":"Answer","text":"Cattle/leather, cocoa, coffee, oil palm, rubber, soya, and wood—including derived goods like wooden furniture, paper, books, tires, and chocolate."}},{"@type":"Question","name":"What is a Due Diligence Statement (DDS) in TRACES NT?","acceptedAnswer":{"@type":"Answer","text":"It is the mandatory electronic filing confirming zero deforestation and legal production, generating a reference number required for EU customs clearance."}},{"@type":"Question","name":"Are SMEs exempt from EUDR geolocation checks?","acceptedAnswer":{"@type":"Answer","text":"SMEs face simplified obligations when sourcing products that already have a valid upstream DDS reference, but direct importers from outside the EU must still file full due diligence."}},{"@type":"Question","name":"What are the penalties for non-compliance?","acceptedAnswer":{"@type":"Answer","text":"Fines up to 4% of EU annual turnover, confiscation of non-compliant goods, and temporary exclusion from public procurement."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jfdagency.com/calculators/"},{"@type":"ListItem","position":2,"name":"ESG · EU Deforestation (EUDR)","item":"https://jfdagency.com/calculators/?category=Privacy%2C%20ESG%20%26%20Payments"},{"@type":"ListItem","position":3,"name":"EUDR (EU Deforestation Regulation) Compliance Cost Calculator","item":"https://jfdagency.com/calculators/eudr-deforestation-compliance-cost-calculator/"}]}]}</script>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="/calculators/" class="brand">Try<span>JFD</span> · EU B2B Benchmarks</a>
+      <span class="badge">ESG · EU Deforestation (EUDR)</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav aria-label="Breadcrumb" class="breadcrumbs">
+      <a href="/calculators/">Home</a>
+      <span aria-hidden="true">›</span>
+      <span>ESG · EU Deforestation (EUDR)</span>
+      <span aria-hidden="true">›</span>
+      <span>EUDR (EU Deforestation Regulation) Compliance Cost Calculator</span>
+    </nav>
+    <h1>EUDR (EU Deforestation Regulation) Compliance Cost Calculator</h1>
+    <p class="lead-copy">Estimate EU Deforestation Regulation (EU 2023/1115) compliance costs: geolocation polygons, TRACES NT Due Diligence Statements, and supplier verification.</p>
+
+    <section class="quick-answer" aria-label="Quick Answer">
+      <div class="quick-answer-label">Quick Answer · 2026 EU Benchmark</div>
+      <p>EUDR compliance typically costs €8,000 to €24,000 for SME importers of timber, paper, coffee, cocoa, rubber, or leather goods and €30,000 to €95,000 for multi-commodity traders, taking 6 to 18 weeks.</p>
+    </section>
+
+    <section class="calc-grid" aria-label="Interactive Calculator">
+      <div class="card">
+        <h2 style="margin-bottom:18px;">Configure Your Organization</h2>
+        <form id="calc-inputs-form" onsubmit="return false;">
+          
+        <div class="field">
+          <label for="input-commodities">In-Scope EUDR Commodities</label>
+          <select id="input-commodities" data-calc-input="0" data-label="In-Scope EUDR Commodities">
+            <option value="0" data-mult="1" data-weeks="0">1 commodity (e.g. Timber / Furniture / Paper)</option>
+<option value="1" data-mult="1.6" data-weeks="3">2 – 3 commodities (e.g. Rubber, Leather, Wood)</option>
+<option value="2" data-mult="2.5" data-weeks="6">4+ commodities (Food / Agro / Retail)</option>
+          </select>
+        </div>
+      
+
+        <div class="field">
+          <label for="input-suppliers">Non-EU Direct Suppliers</label>
+          <select id="input-suppliers" data-calc-input="1" data-label="Non-EU Direct Suppliers">
+            <option value="0" data-mult="1" data-weeks="0">Up to 10 suppliers</option>
+<option value="1" data-mult="1.7" data-weeks="4">11 – 50 suppliers</option>
+<option value="2" data-mult="2.8" data-weeks="8">50+ suppliers</option>
+          </select>
+        </div>
+      
+
+        <div class="field">
+          <label for="input-geo">Plot Geolocation Data Availability</label>
+          <select id="input-geo" data-calc-input="2" data-label="Plot Geolocation Data Availability">
+            <option value="0" data-mult="1" data-weeks="0">Suppliers already provide GeoJSON polygons</option>
+<option value="1" data-mult="1.5" data-weeks="4">Need supplier onboarding &amp; satellite checks</option>
+          </select>
+        </div>
+      
+        </form>
+      </div>
+
+      <div class="result-panel">
+        <div class="result-kicker">Estimated Year-1 Budget</div>
+        <div class="result-cost" id="res-cost">€10,000 – €24,000</div>
+        <div class="result-time" id="res-timeline">Estimated timeline: 6 – 12 weeks</div>
+
+        <div class="breakdown-box" aria-label="Estimated Cost Breakdown">
+          <div class="breakdown-title">Estimated 3-Part Breakdown</div>
+          <div class="breakdown-row">
+            <span>Software / GRC Tooling</span>
+            <strong id="bd-soft">€3,000 – €7,200</strong>
+          </div>
+          <div class="breakdown-row">
+            <span>External Audit &amp; Legal</span>
+            <strong id="bd-audit">€4,500 – €10,800</strong>
+          </div>
+          <div class="breakdown-row">
+            <span>Internal Implementation</span>
+            <strong id="bd-internal">€2,500 – €6,000</strong>
+          </div>
+        </div>
+
+        <a href="#lead-form"  class="btn-primary" id="affiliate-cta" data-affiliate-url="" data-affiliate-partner="">
+          Get Free EUDR Budget Breakdown →
+        </a>
+
+        <div class="lead-box" id="lead-form">
+          <h3>Request Tailored Breakdown (Optional)</h3>
+          <p>Get a PDF vendor comparison &amp; implementation checklist sent to your work email.</p>
+          <form id="b2b-lead-form">
+            <input type="text" name="name" placeholder="Full name" required />
+            <input type="email" name="email" placeholder="Work email (e.g. name@company.eu)" required />
+            <input type="text" name="company" placeholder="Company name" required />
+            <button type="submit" class="btn-dark" id="lead-submit-btn" style="background:#ffffff;color:#0f172a;">
+              Send My Cost Breakdown
+            </button>
+            <p style="font-size:0.75rem;color:#94a3b8;margin:8px 0 0;line-height:1.4;">
+              By submitting, you agree to our <a href="/privacy/" style="color:#5eead4;text-decoration:underline;">Privacy Policy</a> (GDPR compliant, 180-day retention).
+            </p>
+            <div class="form-msg" id="lead-form-msg" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Cost Tiers Comparison" style="margin-bottom: 36px;">
+      <h2>Typical EU Budget Tiers</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tier</th>
+              <th>Company Profile</th>
+              <th>Estimated Cost</th>
+              <th>Timeline</th>
+              <th>Typical Scope</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+        <tr>
+          <td><strong>SME Importer</strong></td>
+          <td>1 commodity, &lt; 10 suppliers</td>
+          <td><strong>€8,000 – €22,000</strong></td>
+          <td>6 – 10 weeks</td>
+          <td>TRACES NT setup, GeoJSON validation, Due Diligence Statement (DDS) workflow</td>
+        </tr>
+      
+
+        <tr>
+          <td><strong>Mid-Market Distributor</strong></td>
+          <td>2–3 commodities, 11–50 suppliers</td>
+          <td><strong>€25,000 – €55,000</strong></td>
+          <td>10 – 16 weeks</td>
+          <td>Automated satellite deforestation screening, customs ERP integration</td>
+        </tr>
+      
+
+        <tr>
+          <td><strong>Enterprise Trader</strong></td>
+          <td>4+ commodities, 50+ suppliers</td>
+          <td><strong>€60,000 – €95,000+</strong></td>
+          <td>16 – 24 weeks</td>
+          <td>Full multi-tier plot traceability, independent audit, annual EUDR reporting</td>
+        </tr>
+      
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" style="margin:28px 0;border-left:4px solid var(--accent);background:var(--accent-soft);" aria-label="Next Step Tool">
+        <h2 style="font-size:1.15rem;margin-bottom:8px;">Next Step: Build a Free EU Digital Product Passport (ESPR)</h2>
+        <p style="margin:0 0 12px;color:var(--muted);font-size:0.95rem;">Generate a scannable GS1 Digital Link QR code and ESPR-ready JSON-LD passport for batteries, textiles, electronics, or furniture directly in your browser.</p>
+        <a href="https://jfdagency.com/en/dpp/" target="_blank" rel="noopener" style="font-weight:700;color:var(--accent);text-decoration:underline;">Open Free EU DPP Builder →</a>
+      </section>
+
+    <section class="card" style="margin-bottom:32px;" aria-label="Cost Drivers and Methodology">
+      <h2>Key Cost Drivers &amp; Optimization Tips</h2>
+      <p style="color:var(--muted);font-size:0.9rem;margin-top:0;">Last benchmark review: <strong>2026-11-30</strong> · Calibrated for EU Member State scope.</p>
+      <div style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:16px;">
+        <div>
+          <h3 style="font-size:1.02rem;margin:0 0 8px;">What Drives the Budget</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:0.92rem;"><li>Collecting and validating GPS coordinates/polygons for plots above 4 hectares</li>
+<li>Satellite deforestation-free verification against the December 31, 2020 cutoff date</li>
+<li>Submitting Due Diligence Statements (DDS) into the EU TRACES NT registry per shipment</li></ul>
+        </div>
+        <div>
+          <h3 style="font-size:1.02rem;margin:0 0 8px;">How to Reduce Year-1 Costs</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:0.92rem;"><li>Audit HS/CN tariff codes first so you only scope Annex I regulated products</li>
+<li>Collect standardized GeoJSON files from suppliers alongside existing commercial invoices</li>
+<li>Combine EUDR supplier traceability with EU DPP data collection to avoid double work</li></ul>
+        </div>
+      </div>
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border);">
+        <h3 style="font-size:1rem;margin:0 0 6px;">Official EU Regulatory References</h3>
+        <ul style="margin:0;padding-left:18px;font-size:0.9rem;"><li><a href="https://eur-lex.europa.eu/eli/reg/2023/1115/oj" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">Regulation (EU) 2023/1115 (EUDR) — EUR-Lex Official Text</a></li></ul>
+      </div>
+    </section>
+
+    <section aria-label="Frequently Asked Questions">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        
+        <details>
+          <summary>Which products are covered by the EU Deforestation Regulation (EUDR)?</summary>
+          <p>Cattle/leather, cocoa, coffee, oil palm, rubber, soya, and wood—including derived goods like wooden furniture, paper, books, tires, and chocolate.</p>
+        </details>
+      
+
+        <details>
+          <summary>What is a Due Diligence Statement (DDS) in TRACES NT?</summary>
+          <p>It is the mandatory electronic filing confirming zero deforestation and legal production, generating a reference number required for EU customs clearance.</p>
+        </details>
+      
+
+        <details>
+          <summary>Are SMEs exempt from EUDR geolocation checks?</summary>
+          <p>SMEs face simplified obligations when sourcing products that already have a valid upstream DDS reference, but direct importers from outside the EU must still file full due diligence.</p>
+        </details>
+      
+
+        <details>
+          <summary>What are the penalties for non-compliance?</summary>
+          <p>Fines up to 4% of EU annual turnover, confiscation of non-compliant goods, and temporary exclusion from public procurement.</p>
+        </details>
+      
+      </div>
+    </section>
+
+    <section class="related-section" aria-label="Related EU Compliance Calculators">
+      <h2>Related EU Compliance Calculators</h2>
+      <div class="related-grid">
+        
+          <a href="/calculators/eu-gpsr-compliance-cost-calculator/" class="related-card">
+            <div>
+              <span class="badge">EU Product Compliance · Regulation 2023/988</span>
+              <h3>EU GPSR Compliance Cost Calculator (Regulation 2023/988)</h3>
+              <p>Estimate EU General Product Safety Regulation (GPSR 2023/988) costs for e-commerce brands: EU Responsible Person, catalog metafields, and labeling.</p>
+            </div>
+            <span class="dir-link">Open Calculator →</span>
+          </a>
+        
+
+          <a href="/calculators/dora-compliance-cost-calculator-fintech/" class="related-card">
+            <div>
+              <span class="badge">FinTech · EU Regulation</span>
+              <h3>DORA Compliance Cost Calculator for EU FinTechs</h3>
+              <p>Calculate ICT risk management, TLPT penetration testing, and ICT third-party register costs under the EU Digital Operational Resilience Act (DORA).</p>
+            </div>
+            <span class="dir-link">Open Calculator →</span>
+          </a>
+        
+
+          <a href="/calculators/nis2-compliance-cost-calculator/" class="related-card">
+            <div>
+              <span class="badge">Cybersecurity · EU Directive</span>
+              <h3>NIS2 Directive Compliance Cost Calculator (EU)</h3>
+              <p>Estimate your NIS2 compliance budget and implementation timeline in the EU based on entity classification, headcount, and ISO 27001 maturity.</p>
+            </div>
+            <span class="dir-link">Open Calculator →</span>
+          </a>
+        
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+      <span>© 2026 TryJFD Agency · European B2B Compliance &amp; Ops Benchmarks</span>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;font-weight:600;">
+        <a href="https://jfdagency.com/en/nis2/" target="_blank" rel="noopener">NIS2 Vendor Pass</a>
+        <a href="https://jfdagency.com/en/gpsr/" target="_blank" rel="noopener">GPSR Generator</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/calculators/">Tool Directory</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var BASE_MIN = 10000;
+      var BASE_MAX = 24000;
+      var BASE_WEEKS_MIN = 6;
+      var BASE_WEEKS_MAX = 12;
+      var WEIGHTS = [0.3,0.45,0.25];
+      var SLUG = "eudr-deforestation-compliance-cost-calculator";
+      var TITLE = "EUDR (EU Deforestation Regulation) Compliance Cost Calculator";
+
+      var selects = Array.prototype.slice.call(document.querySelectorAll('[data-calc-input]'));
+      var costEl = document.getElementById('res-cost');
+      var timeEl = document.getElementById('res-timeline');
+      var bdSoftEl = document.getElementById('bd-soft');
+      var bdAuditEl = document.getElementById('bd-audit');
+      var bdInternalEl = document.getElementById('bd-internal');
+
+      var currentEstimate = '';
+      var currentTimeline = '';
+      var currentSummary = '';
+
+      function formatEur(n) {
+        return '€' + Math.round(n).toLocaleString('en-IE');
+      }
+
+      function formatPartRange(minC, maxC, weight) {
+        var lo = Math.round((minC * weight) / 100) * 100;
+        var hi = Math.round((maxC * weight) / 100) * 100;
+        return formatEur(lo) + ' – ' + formatEur(hi);
+      }
+
+      function recalculate() {
+        var mult = 1;
+        var weeksAdd = 0;
+        var parts = [];
+
+        selects.forEach(function (sel) {
+          var opt = sel.options[sel.selectedIndex];
+          if (!opt) return;
+          mult *= parseFloat(opt.getAttribute('data-mult') || '1');
+          weeksAdd += parseFloat(opt.getAttribute('data-weeks') || '0');
+          parts.push(sel.getAttribute('data-label') + ': ' + opt.text);
+        });
+
+        var minCost = Math.max(1500, Math.round((BASE_MIN * mult) / 500) * 500);
+        var maxCost = Math.max(minCost + 2500, Math.round((BASE_MAX * mult) / 500) * 500);
+        var minWeeks = Math.max(2, Math.round(BASE_WEEKS_MIN + weeksAdd));
+        var maxWeeks = Math.max(minWeeks + 2, Math.round(BASE_WEEKS_MAX + weeksAdd));
+
+        currentEstimate = formatEur(minCost) + ' – ' + formatEur(maxCost);
+        currentTimeline = minWeeks + ' – ' + maxWeeks + ' weeks';
+        currentSummary = parts.join(' | ');
+
+        costEl.textContent = currentEstimate;
+        timeEl.textContent = 'Estimated timeline: ' + currentTimeline;
+
+        if (bdSoftEl) bdSoftEl.textContent = formatPartRange(minCost, maxCost, WEIGHTS[0] || 0.3);
+        if (bdAuditEl) bdAuditEl.textContent = formatPartRange(minCost, maxCost, WEIGHTS[1] || 0.45);
+        if (bdInternalEl) bdInternalEl.textContent = formatPartRange(minCost, maxCost, WEIGHTS[2] || 0.25);
+      }
+
+      selects.forEach(function (sel) {
+        sel.addEventListener('change', recalculate);
+      });
+      recalculate();
+
+      var leadForm = document.getElementById('b2b-lead-form');
+      var submitBtn = document.getElementById('lead-submit-btn');
+      var msgEl = document.getElementById('lead-form-msg');
+      var affiliateCta = document.getElementById('affiliate-cta');
+
+      function trackClick(slug, target) {
+        try {
+          var payload = JSON.stringify({ slug: slug, target: target });
+          if (navigator.sendBeacon) {
+            navigator.sendBeacon('https://jfdagency.com/calculators/api/click', new Blob([payload], { type: 'application/json' }));
+          } else {
+            fetch('https://jfdagency.com/calculators/api/click', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: payload,
+              keepalive: true,
+            }).catch(function () {});
+          }
+        } catch (_) {}
+      }
+
+      if (affiliateCta) {
+        affiliateCta.addEventListener('click', function (e) {
+          var affUrl = affiliateCta.getAttribute('data-affiliate-url');
+          var affPartner = affiliateCta.getAttribute('data-affiliate-partner');
+
+          if (affUrl) {
+            trackClick(SLUG, affPartner || affUrl);
+            return;
+          }
+
+          trackClick(SLUG, 'lead_form');
+          var box = document.getElementById('lead-form');
+          if (box) {
+            e.preventDefault();
+            box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            var firstInput = box.querySelector('input[name="name"]');
+            if (firstInput) setTimeout(function () { firstInput.focus(); }, 250);
+          }
+        });
+      }
+
+      if (leadForm) {
+        leadForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          msgEl.textContent = '';
+          msgEl.className = 'form-msg';
+
+          var name = leadForm.querySelector('input[name="name"]').value.trim();
+          var email = leadForm.querySelector('input[name="email"]').value.trim();
+          var company = leadForm.querySelector('input[name="company"]').value.trim();
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+            msgEl.textContent = 'Please enter a valid work email address.';
+            msgEl.className = 'form-msg err';
+            return;
+          }
+
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+
+          fetch('https://jfdagency.com/calculators/api/lead', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              url: window.location.origin + window.location.pathname,
+              calculator: SLUG + ' (' + TITLE + ')',
+              name: name,
+              email: email,
+              company: company,
+              estimate: currentEstimate,
+              timeline: currentTimeline,
+              details: currentSummary,
+            }),
+          })
+            .then(function (r) {
+              return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, data: d }; });
+            })
+            .then(function (res) {
+              if (!res.ok || !res.data.ok) {
+                throw new Error(res.data.error || 'Unable to submit request.');
+              }
+              msgEl.textContent = res.data.message || 'Request received! Check your inbox shortly.';
+              msgEl.className = 'form-msg ok';
+              leadForm.reset();
+            })
+            .catch(function (err) {
+              msgEl.textContent = err.message || 'Network error. Please try again.';
+              msgEl.className = 'form-msg err';
+            })
+            .finally(function () {
+              submitBtn.disabled = false;
+              submitBtn.textContent = 'Send My Cost Breakdown';
+            });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NIS2 Compliance Cost Calculator (EU 2026) | JFD Agency</title>
+  <meta name="description" content="Estimate your NIS2 compliance budget and implementation timeline in the EU based on entity classification, headcount, and ISO 27001 maturity." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jfdagency.com/calculators/nis2-compliance-cost-calculator/" />
+  <meta property="og:title" content="NIS2 Compliance Cost Calculator (EU 2026) | JFD Agency" />
+  <meta property="og:description" content="Estimate your NIS2 compliance budget and implementation timeline in the EU based on entity classification, headcount, and ISO 27001 maturity." />
+  <meta property="og:url" content="https://jfdagency.com/calculators/nis2-compliance-cost-calculator/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NIS2 Compliance Cost Calculator (EU 2026) | JFD Agency" />
+  <meta name="twitter:description" content="Estimate your NIS2 compliance budget and implementation timeline in the EU based on entity classification, headcount, and ISO 27001 maturity." />
+  <link rel="stylesheet" href="/calculators/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"NIS2 Directive Compliance Cost Calculator (EU)","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://jfdagency.com/calculators/nis2-compliance-cost-calculator/","dateModified":"2026-11-26","description":"Estimate your NIS2 compliance budget and implementation timeline in the EU based on entity classification, headcount, and ISO 27001 maturity.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"provider":{"@type":"Organization","name":"JFD Agency","url":"https://jfdagency.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the biggest cost driver in NIS2 compliance?","acceptedAnswer":{"@type":"Answer","text":"Technical remediation—such as implementing centralized logging, automated vulnerability scanning, and supply-chain risk assessments—typically accounts for 55% to 65% of the total budget, far exceeding legal drafting."}},{"@type":"Question","name":"Does having ISO 27001 reduce NIS2 compliance costs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Organizations with an active ISO 27001 ISMS already cover roughly 70% of NIS2 Article 21 risk-management measures, cutting external consulting and timeline by 30% to 40%."}},{"@type":"Question","name":"What are the penalties for NIS2 non-compliance?","acceptedAnswer":{"@type":"Answer","text":"Essential entities face fines up to €10M or 2% of global annual turnover, while Important entities face up to €7M or 1.4% of global turnover, alongside personal management liability."}},{"@type":"Question","name":"Are there recurring annual costs after initial NIS2 compliance?","acceptedAnswer":{"@type":"Answer","text":"Yes. Ongoing NIS2 governance, annual penetration testing, SIEM monitoring, and supplier re-assessments typically cost 35% to 50% of the initial year-one rollout."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jfdagency.com/calculators/"},{"@type":"ListItem","position":2,"name":"Cybersecurity · EU Directive","item":"https://jfdagency.com/calculators/?category=Cybersecurity%20%26%20Certifications"},{"@type":"ListItem","position":3,"name":"NIS2 Directive Compliance Cost Calculator (EU)","item":"https://jfdagency.com/calculators/nis2-compliance-cost-calculator/"}]}]}</script>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="/calculators/" class="brand">Try<span>JFD</span> · EU B2B Benchmarks</a>
+      <span class="badge">Cybersecurity · EU Directive</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav aria-label="Breadcrumb" class="breadcrumbs">
+      <a href="/calculators/">Home</a>
+      <span aria-hidden="true">›</span>
+      <span>Cybersecurity · EU Directive</span>
+      <span aria-hidden="true">›</span>
+      <span>NIS2 Directive Compliance Cost Calculator (EU)</span>
+    </nav>
+    <h1>NIS2 Directive Compliance Cost Calculator (EU)</h1>
+    <p class="lead-copy">Estimate your NIS2 compliance budget and implementation timeline in the EU based on entity classification, headcount, and ISO 27001 maturity.</p>
+
+    <section class="quick-answer" aria-label="Quick Answer">
+      <div class="quick-answer-label">Quick Answer · 2026 EU Benchmark</div>
+      <p>NIS2 compliance for European organizations typically costs €14,000 to €28,000 for smaller/ISO-aligned teams and €28,000 to €65,000 for mid-market entities, taking 6 to 20 weeks depending on Essential vs. Important classification and logging maturity.</p>
+    </section>
+
+    <section class="calc-grid" aria-label="Interactive Calculator">
+      <div class="card">
+        <h2 style="margin-bottom:18px;">Configure Your Organization</h2>
+        <form id="calc-inputs-form" onsubmit="return false;">
+          
+        <div class="field">
+          <label for="input-headcount">Company Headcount</label>
+          <select id="input-headcount" data-calc-input="0" data-label="Company Headcount">
+            <option value="0" data-mult="1" data-weeks="0">50 – 100 employees (Medium)</option>
+<option value="1" data-mult="1.45" data-weeks="3">101 – 250 employees (Mid-Market)</option>
+<option value="2" data-mult="2.1" data-weeks="6">251 – 1,000 employees (Large)</option>
+<option value="3" data-mult="3" data-weeks="10">1,000+ employees (Enterprise)</option>
+          </select>
+        </div>
+      
+
+        <div class="field">
+          <label for="input-entity_type">NIS2 Classification</label>
+          <select id="input-entity_type" data-calc-input="1" data-label="NIS2 Classification">
+            <option value="0" data-mult="1" data-weeks="0">Important Entity (Manufacturing, Digital, SaaS)</option>
+<option value="1" data-mult="1.35" data-weeks="4">Essential Entity (Energy, Finance, Health, Cloud)</option>
+          </select>
+        </div>
+      
+
+        <div class="field">
+          <label for="input-maturity">Current Security Maturity</label>
+          <select id="input-maturity" data-calc-input="2" data-label="Current Security Maturity">
+            <option value="0" data-mult="0.65" data-weeks="-2">ISO 27001 certified / mature controls</option>
+<option value="1" data-mult="1" data-weeks="0">Partial policies &amp; basic tooling</option>
+<option value="2" data-mult="1.45" data-weeks="5">Starting from scratch (no formal ISMS)</option>
+          </select>
+        </div>
+      
+
+        <div class="field">
+          <label for="input-jurisdiction">Primary EU Jurisdiction</label>
+          <select id="input-jurisdiction" data-calc-input="3" data-label="Primary EU Jurisdiction">
+            <option value="0" data-mult="1" data-weeks="0">Single EU Member State</option>
+<option value="1" data-mult="1.25" data-weeks="3">Multi-country EU operations (2–5 states)</option>
+<option value="2" data-mult="1.5" data-weeks="5">Pan-European (6+ Member States)</option>
+          </select>
+        </div>
+      
+        </form>
+      </div>
+
+      <div class="result-panel">
+        <div class="result-kicker">Estimated Year-1 Budget</div>
+        <div class="result-cost" id="res-cost">€14,000 – €28,000</div>
+        <div class="result-time" id="res-timeline">Estimated timeline: 6 – 12 weeks</div>
+
+        <div class="breakdown-box" aria-label="Estimated Cost Breakdown">
+          <div class="breakdown-title">Estimated 3-Part Breakdown</div>
+          <div class="breakdown-row">
+            <span>Software / GRC Tooling</span>
+            <strong id="bd-soft">€4,200 – €8,400</strong>
+          </div>
+          <div class="breakdown-row">
+            <span>External Audit &amp; Legal</span>
+            <strong id="bd-audit">€5,600 – €11,200</strong>
+          </div>
+          <div class="breakdown-row">
+            <span>Internal Implementation</span>
+            <strong id="bd-internal">€4,200 – €8,400</strong>
+          </div>
+        </div>
+
+        <a href="#lead-form"  class="btn-primary" id="affiliate-cta" data-affiliate-url="" data-affiliate-partner="">
+          Compare NIS2 Automation Platforms →
+        </a>
+
+        <div class="lead-box" id="lead-form">
+          <h3>Request Tailored Breakdown (Optional)</h3>
+          <p>Get a PDF vendor comparison &amp; implementation checklist sent to your work email.</p>
+          <form id="b2b-lead-form">
+            <input type="text" name="name" placeholder="Full name" required />
+            <input type="email" name="email" placeholder="Work email (e.g. name@company.eu)" required />
+            <input type="text" name="company" placeholder="Company name" required />
+            <button type="submit" class="btn-dark" id="lead-submit-btn" style="background:#ffffff;color:#0f172a;">
+              Send My Cost Breakdown
+            </button>
+            <p style="font-size:0.75rem;color:#94a3b8;margin:8px 0 0;line-height:1.4;">
+              By submitting, you agree to our <a href="/privacy/" style="color:#5eead4;text-decoration:underline;">Privacy Policy</a> (GDPR compliant, 180-day retention).
+            </p>
+            <div class="form-msg" id="lead-form-msg" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Cost Tiers Comparison" style="margin-bottom: 36px;">
+      <h2>Typical EU Budget Tiers</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tier</th>
+              <th>Company Profile</th>
+              <th>Estimated Cost</th>
+              <th>Timeline</th>
+              <th>Typical Scope</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+        <tr>
+          <td><strong>Small / Important</strong></td>
+          <td>50–100 staff, single EU country</td>
+          <td><strong>€14,000 – €28,000</strong></td>
+          <td>6 – 12 weeks</td>
+          <td>Gap assessment, incident reporting workflow (24h/72h), MFA &amp; backup hardening</td>
+        </tr>
+      
+
+        <tr>
+          <td><strong>Mid-Market</strong></td>
+          <td>100–500 staff, partial controls</td>
+          <td><strong>€28,000 – €65,000</strong></td>
+          <td>10 – 20 weeks</td>
+          <td>Full Art. 21 controls, supplier risk program, SIEM/logging, board training</td>
+        </tr>
+      
+
+        <tr>
+          <td><strong>Enterprise / Essential</strong></td>
+          <td>500+ staff, multi-jurisdiction</td>
+          <td><strong>€75,000 – €180,000+</strong></td>
+          <td>18 – 32 weeks</td>
+          <td>Cross-border CSIRT registration, external audit readiness, SOC integration</td>
+        </tr>
+      
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" style="margin:28px 0;border-left:4px solid var(--accent);background:var(--accent-soft);" aria-label="Next Step Tool">
+        <h2 style="font-size:1.15rem;margin-bottom:8px;">Next Step: Run a Free External NIS2 Perimeter Scan</h2>
+        <p style="margin:0 0 12px;color:var(--muted);font-size:0.95rem;">Need instant technical evidence for enterprise procurement? Test your domain's SPF, DKIM, DMARC, TLS, and HTTP security headers in 15 seconds with JFD Agency's free NIS2 Vendor Pass scanner.</p>
+        <a href="https://jfdagency.com/en/nis2/" target="_blank" rel="noopener" style="font-weight:700;color:var(--accent);text-decoration:underline;">Open Free NIS2 Perimeter Scanner →</a>
+      </section>
+
+    <section class="card" style="margin-bottom:32px;" aria-label="Cost Drivers and Methodology">
+      <h2>Key Cost Drivers &amp; Optimization Tips</h2>
+      <p style="color:var(--muted);font-size:0.9rem;margin-top:0;">Last benchmark review: <strong>2026-11-26</strong> · Calibrated for EU Member State scope.</p>
+      <div style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:16px;">
+        <div>
+          <h3 style="font-size:1.02rem;margin:0 0 8px;">What Drives the Budget</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:0.92rem;"><li>Organization headcount, multi-entity / cross-border EU Member State scope, and number of production systems.</li>
+<li>Existing security or regulatory baseline (e.g. whether ISO 27001, SOC 2, or documented RoPA/policies are already in place).</li>
+<li>External accredited audit, penetration testing, legal review, and specialized compliance automation tooling fees.</li></ul>
+        </div>
+        <div>
+          <h3 style="font-size:1.02rem;margin:0 0 8px;">How to Reduce Year-1 Costs</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:0.92rem;"><li>Reuse existing ISO 27001 / GDPR evidence and control mappings instead of running isolated compliance projects.</li>
+<li>Automate recurring evidence collection, perimeter checks, and vendor disclosures before engaging external auditors.</li>
+<li>Scope phase 1 strictly to in-scope EU entities, high-risk systems, or core revenue workflows.</li></ul>
+        </div>
+      </div>
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border);">
+        <h3 style="font-size:1rem;margin:0 0 6px;">Official EU Regulatory References</h3>
+        <ul style="margin:0;padding-left:18px;font-size:0.9rem;"><li><a href="https://eur-lex.europa.eu/eli/dir/2022/2555/oj" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">Directive (EU) 2022/2555 (NIS2) — EUR-Lex Official Text</a></li>
+<li><a href="https://www.enisa.europa.eu/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">ENISA NIS2 Technical Implementation Guidance</a></li></ul>
+      </div>
+    </section>
+
+    <section aria-label="Frequently Asked Questions">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        
+        <details>
+          <summary>What is the biggest cost driver in NIS2 compliance?</summary>
+          <p>Technical remediation—such as implementing centralized logging, automated vulnerability scanning, and supply-chain risk assessments—typically accounts for 55% to 65% of the total budget, far exceeding legal drafting.</p>
+        </details>
+      
+
+        <details>
+          <summary>Does having ISO 27001 reduce NIS2 compliance costs?</summary>
+          <p>Yes. Organizations with an active ISO 27001 ISMS already cover roughly 70% of NIS2 Article 21 risk-management measures, cutting external consulting and timeline by 30% to 40%.</p>
+        </details>
+      
+
+        <details>
+          <summary>What are the penalties for NIS2 non-compliance?</summary>
+          <p>Essential entities face fines up to €10M or 2% of global annual turnover, while Important entities face up to €7M or 1.4% of global turnover, alongside personal management liability.</p>
+        </details>
+      
+
+        <details>
+          <summary>Are there recurring annual costs after initial NIS2 compliance?</summary>
+          <p>Yes. Ongoing NIS2 governance, annual penetration testing, SIEM monitoring, and supplier re-assessments typically cost 35% to 50% of the initial year-one rollout.</p>
+        </details>
+      
+      </div>
+    </section>
+
+    <section class="related-section" aria-label="Related EU Compliance Calculators">
+      <h2>Related EU Compliance Calculators</h2>
+      <div class="related-grid">
+        
+          <a href="/calculators/dora-compliance-cost-calculator-fintech/" class="related-card">
+            <div>
+              <span class="badge">FinTech · EU Regulation</span>
+              <h3>DORA Compliance Cost Calculator for EU FinTechs</h3>
+              <p>Calculate ICT risk management, TLPT penetration testing, and ICT third-party register costs under the EU Digital Operational Resilience Act (DORA).</p>
+            </div>
+            <span class="dir-link">Open Calculator →</span>
+          </a>
+        
+
+          <a href="/calculators/eu-cyber-resilience-act-cost-calculator/" class="related-card">
+            <div>
+              <span class="badge">Product Security · EU CRA</span>
+              <h3>EU Cyber Resilience Act (CRA) Cost Calculator</h3>
+              <p>Estimate EU Cyber Resilience Act (CRA) SBOM, vulnerability management, CE marking, and conformity assessment costs for hardware and software vendors.</p>
+            </div>
+            <span class="dir-link">Open Calculator →</span>
+          </a>
+        
+
+          <a href="/calculators/iso-27001-certification-cost-calculator/" class="related-card">
+            <div>
+              <span class="badge">Security · ISO/IEC 27001</span>
+              <h3>ISO 27001 Enterprise Certification &amp; Audit Cost Calculator</h3>
+              <p>Calculate mid-market and enterprise ISO 27001 certification budgets including multi-site ISMS scope, DAkkS/ENAC Stage 1 &amp; 2 audits, and remediation.</p>
+            </div>
+            <span class="dir-link">Open Calculator →</span>
+          </a>
+        
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+      <span>© 2026 TryJFD Agency · European B2B Compliance &amp; Ops Benchmarks</span>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;font-weight:600;">
+        <a href="https://jfdagency.com/en/nis2/" target="_blank" rel="noopener">NIS2 Vendor Pass</a>
+        <a href="https://jfdagency.com/en/gpsr/" target="_blank" rel="noopener">GPSR Generator</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/calculators/">Tool Directory</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var BASE_MIN = 21500;
+      var BASE_MAX = 43000;
+      var BASE_WEEKS_MIN = 8;
+      var BASE_WEEKS_MAX = 14;
+      var WEIGHTS = [0.3,0.4,0.3];
+      var SLUG = "nis2-compliance-cost-calculator";
+      var TITLE = "NIS2 Directive Compliance Cost Calculator (EU)";
+
+      var selects = Array.prototype.slice.call(document.querySelectorAll('[data-calc-input]'));
+      var costEl = document.getElementById('res-cost');
+      var timeEl = document.getElementById('res-timeline');
+      var bdSoftEl = document.getElementById('bd-soft');
+      var bdAuditEl = document.getElementById('bd-audit');
+      var bdInternalEl = document.getElementById('bd-internal');
+
+      var currentEstimate = '';
+      var currentTimeline = '';
+      var currentSummary = '';
+
+      function formatEur(n) {
+        return '€' + Math.round(n).toLocaleString('en-IE');
+      }
+
+      function formatPartRange(minC, maxC, weight) {
+        var lo = Math.round((minC * weight) / 100) * 100;
+        var hi = Math.round((maxC * weight) / 100) * 100;
+        return formatEur(lo) + ' – ' + formatEur(hi);
+      }
+
+      function recalculate() {
+        var mult = 1;
+        var weeksAdd = 0;
+        var parts = [];
+
+        selects.forEach(function (sel) {
+          var opt = sel.options[sel.selectedIndex];
+          if (!opt) return;
+          mult *= parseFloat(opt.getAttribute('data-mult') || '1');
+          weeksAdd += parseFloat(opt.getAttribute('data-weeks') || '0');
+          parts.push(sel.getAttribute('data-label') + ': ' + opt.text);
+        });
+
+        var minCost = Math.max(1500, Math.round((BASE_MIN * mult) / 500) * 500);
+        var maxCost = Math.max(minCost + 2500, Math.round((BASE_MAX * mult) / 500) * 500);
+        var minWeeks = Math.max(2, Math.round(BASE_WEEKS_MIN + weeksAdd));
+        var maxWeeks = Math.max(minWeeks + 2, Math.round(BASE_WEEKS_MAX + weeksAdd));
+
+        currentEstimate = formatEur(minCost) + ' – ' + formatEur(maxCost);
+        currentTimeline = minWeeks + ' – ' + maxWeeks + ' weeks';
+        currentSummary = parts.join(' | ');
+
+        costEl.textContent = currentEstimate;
+        timeEl.textContent = 'Estimated timeline: ' + currentTimeline;
+
+        if (bdSoftEl) bdSoftEl.textContent = formatPartRange(minCost, maxCost, WEIGHTS[0] || 0.3);
+        if (bdAuditEl) bdAuditEl.textContent = formatPartRange(minCost, maxCost, WEIGHTS[1] || 0.45);
+        if (bdInternalEl) bdInternalEl.textContent = formatPartRange(minCost, maxCost, WEIGHTS[2] || 0.25);
+      }
+
+      selects.forEach(function (sel) {
+        sel.addEventListener('change', recalculate);
+      });
+      recalculate();
+
+      var leadForm = document.getElementById('b2b-lead-form');
+      var submitBtn = document.getElementById('lead-submit-btn');
+      var msgEl = document.getElementById('lead-form-msg');
+      var affiliateCta = document.getElementById('affiliate-cta');
+
+      function trackClick(slug, target) {
+        try {
+          var payload = JSON.stringify({ slug: slug, target: target });
+          if (navigator.sendBeacon) {
+            navigator.sendBeacon('https://jfdagency.com/calculators/api/click', new Blob([payload], { type: 'application/json' }));
+          } else {
+            fetch('https://jfdagency.com/calculators/api/click', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: payload,
+              keepalive: true,
+            }).catch(function () {});
+          }
+        } catch (_) {}
+      }
+
+      if (affiliateCta) {
+        affiliateCta.addEventListener('click', function (e) {
+          var affUrl = affiliateCta.getAttribute('data-affiliate-url');
+          var affPartner = affiliateCta.getAttribute('data-affiliate-partner');
+
+          if (affUrl) {
+            trackClick(SLUG, affPartner || affUrl);
+            return;
+          }
+
+          trackClick(SLUG, 'lead_form');
+          var box = document.getElementById('lead-form');
+          if (box) {
+            e.preventDefault();
+            box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            var firstInput = box.querySelector('input[name="name"]');
+            if (firstInput) setTimeout(function () { firstInput.focus(); }, 250);
+          }
+        });
+      }
+
+      if (leadForm) {
+        leadForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          msgEl.textContent = '';
+          msgEl.className = 'form-msg';
+
+          var name = leadForm.querySelector('input[name="name"]').value.trim();
+          var email = leadForm.querySelector('input[name="email"]').value.trim();
+          var company = leadForm.querySelector('input[name="company"]').value.trim();
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+            msgEl.textContent = 'Please enter a valid work email address.';
+            msgEl.className = 'form-msg err';
+            return;
+          }
+
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+
+          fetch('https://jfdagency.com/calculators/api/lead', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              url: window.location.origin + window.location.pathname,
+              calculator: SLUG + ' (' + TITLE + ')',
+              name: name,
+              email: email,
+              company: company,
+              estimate: currentEstimate,
+              timeline: currentTimeline,
+              details: currentSummary,
+            }),
+          })
+            .then(function (r) {
+              return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, data: d }; });
+            })
+            .then(function (res) {
+              if (!res.ok || !res.data.ok) {
+                throw new Error(res.data.error || 'Unable to submit request.');
+              }
+              msgEl.textContent = res.data.message || 'Request received! Check your inbox shortly.';
+              msgEl.className = 'form-msg ok';
+              leadForm.reset();
+            })
+            .catch(function (err) {
+              msgEl.textContent = err.message || 'Network error. Please try again.';
+              msgEl.className = 'form-msg err';
+            })
+            .finally(function () {
+              submitBtn.disabled = false;
+              submitBtn.textContent = 'Send My Cost Breakdown';
+            });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

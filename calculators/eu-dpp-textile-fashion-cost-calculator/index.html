@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EU DPP Textile &amp; Fashion Cost Calculator (2026) | JFD Agency</title>
+  <meta name="description" content="Estimate EU ESPR Digital Product Passport costs for fashion and apparel brands: SKU QR tagging, GS1 Digital Link, supplier traceability, and JSON-LD setup." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jfdagency.com/calculators/eu-dpp-textile-fashion-cost-calculator/" />
+  <meta property="og:title" content="EU DPP Textile &amp; Fashion Cost Calculator (2026) | JFD Agency" />
+  <meta property="og:description" content="Estimate EU ESPR Digital Product Passport costs for fashion and apparel brands: SKU QR tagging, GS1 Digital Link, supplier traceability, and JSON-LD setup." />
+  <meta property="og:url" content="https://jfdagency.com/calculators/eu-dpp-textile-fashion-cost-calculator/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="EU DPP Textile &amp; Fashion Cost Calculator (2026) | JFD Agency" />
+  <meta name="twitter:description" content="Estimate EU ESPR Digital Product Passport costs for fashion and apparel brands: SKU QR tagging, GS1 Digital Link, supplier traceability, and JSON-LD setup." />
+  <link rel="stylesheet" href="/calculators/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"EU Digital Product Passport (DPP) Cost Calculator for Textiles & Fashion","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://jfdagency.com/calculators/eu-dpp-textile-fashion-cost-calculator/","dateModified":"2026-11-30","description":"Estimate EU ESPR Digital Product Passport costs for fashion and apparel brands: SKU QR tagging, GS1 Digital Link, supplier traceability, and JSON-LD setup.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"provider":{"@type":"Organization","name":"JFD Agency","url":"https://jfdagency.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When does the EU Digital Product Passport become mandatory for textiles?","acceptedAnswer":{"@type":"Answer","text":"Textiles and apparel are the top priority product group under the ESPR (EU) 2024/1781 working plan, with delegated acts rolling out mandatory DPP requirements in 2027–2028."}},{"@type":"Question","name":"What data must a textile DPP include?","acceptedAnswer":{"@type":"Answer","text":"Product GTIN/model ID, fiber composition and recycled content percentage, country of origin, EU economic operator details, care/repairability guidance, and end-of-life recycling instructions."}},{"@type":"Question","name":"Can small fashion brands use standard QR codes for ESPR compliance?","acceptedAnswer":{"@type":"Answer","text":"Yes. A scannable QR code encoding a GS1 Digital Link URL is the standard low-cost carrier accepted for apparel."}},{"@type":"Question","name":"Does DPP replace EU GPSR disclosures on fashion product pages?","acceptedAnswer":{"@type":"Answer","text":"No. DPP builds on top of GPSR (EU 2023/988) by adding circularity, traceability, and machine-readable JSON-LD data."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jfdagency.com/calculators/"},{"@type":"ListItem","position":2,"name":"ESPR · Digital Product Passport","item":"https://jfdagency.com/calculators/?category=EU%20Regulations%20%26%20AI"},{"@type":"ListItem","position":3,"name":"EU Digital Product Passport (DPP) Cost Calculator for Textiles & Fashion","item":"https://jfdagency.com/calculators/eu-dpp-textile-fashion-cost-calculator/"}]}]}</script>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="/calculators/" class="brand">Try<span>JFD</span> · EU B2B Benchmarks</a>
+      <span class="badge">ESPR · Digital Product Passport</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav aria-label="Breadcrumb" class="breadcrumbs">
+      <a href="/calculators/">Home</a>
+      <span aria-hidden="true">›</span>
+      <span>ESPR · Digital Product Passport</span>
+      <span aria-hidden="true">›</span>
+      <span>EU Digital Product Passport (DPP) Cost Calculator for Textiles &amp; Fashion</span>
+    </nav>
+    <h1>EU Digital Product Passport (DPP) Cost Calculator for Textiles &amp; Fashion</h1>
+    <p class="lead-copy">Estimate EU ESPR Digital Product Passport costs for fashion and apparel brands: SKU QR tagging, GS1 Digital Link, supplier traceability, and JSON-LD setup.</p>
+
+    <section class="quick-answer" aria-label="Quick Answer">
+      <div class="quick-answer-label">Quick Answer · 2026 EU Benchmark</div>
+      <p>EU Digital Product Passport (DPP) implementation for textile and fashion brands typically costs €6,500 to €18,000 for emerging DTC labels (up to 500 SKUs) and €22,000 to €65,000 for multi-collection apparel brands, taking 4 to 14 weeks.</p>
+    </section>
+
+    <section class="calc-grid" aria-label="Interactive Calculator">
+      <div class="card">
+        <h2 style="margin-bottom:18px;">Configure Your Organization</h2>
+        <form id="calc-inputs-form" onsubmit="return false;">
+          
+        <div class="field">
+          <label for="input-skus">Active Apparel SKUs per Year</label>
+          <select id="input-skus" data-calc-input="0" data-label="Active Apparel SKUs per Year">
+            <option value="0" data-mult="1" data-weeks="0">Up to 250 SKUs (Boutique / DTC)</option>
+<option value="1" data-mult="1.75" data-weeks="3">251 – 1,500 SKUs (Mid-Market Brand)</option>
+<option value="2" data-mult="2.9" data-weeks="6">1,500+ SKUs (Multi-Season Retail)</option>
+          </select>
+        </div>
+      
+
+        <div class="field">
+          <label for="input-traceability">Supply-Chain Data Readiness</label>
+          <select id="input-traceability" data-calc-input="1" data-label="Supply-Chain Data Readiness">
+            <option value="0" data-mult="1" data-weeks="0">Clean ERP / PLM fiber &amp; mill records</option>
+<option value="1" data-mult="1.4" data-weeks="3">Spreadsheets across Tier-1/Tier-2 mills</option>
+          </select>
+        </div>
+      
+
+        <div class="field">
+          <label for="input-carrier">Physical Data Carrier</label>
+          <select id="input-carrier" data-calc-input="2" data-label="Physical Data Carrier">
+            <option value="0" data-mult="1" data-weeks="0">Woven care-label QR (GS1 Digital Link)</option>
+<option value="1" data-mult="1.45" data-weeks="2">NFC / RFID smart hangtags</option>
+          </select>
+        </div>
+      
+        </form>
+      </div>
+
+      <div class="result-panel">
+        <div class="result-kicker">Estimated Year-1 Budget</div>
+        <div class="result-cost" id="res-cost">€7,500 – €16,500</div>
+        <div class="result-time" id="res-timeline">Estimated timeline: 4 – 8 weeks</div>
+
+        <div class="breakdown-box" aria-label="Estimated Cost Breakdown">
+          <div class="breakdown-title">Estimated 3-Part Breakdown</div>
+          <div class="breakdown-row">
+            <span>Software / GRC Tooling</span>
+            <strong id="bd-soft">€2,600 – €5,800</strong>
+          </div>
+          <div class="breakdown-row">
+            <span>External Audit &amp; Legal</span>
+            <strong id="bd-audit">€3,000 – €6,600</strong>
+          </div>
+          <div class="breakdown-row">
+            <span>Internal Implementation</span>
+            <strong id="bd-internal">€1,900 – €4,100</strong>
+          </div>
+        </div>
+
+        <a href="#lead-form"  class="btn-primary" id="affiliate-cta" data-affiliate-url="" data-affiliate-partner="">
+          Get Free DPP Textile Cost Breakdown →
+        </a>
+
+        <div class="lead-box" id="lead-form">
+          <h3>Request Tailored Breakdown (Optional)</h3>
+          <p>Get a PDF vendor comparison &amp; implementation checklist sent to your work email.</p>
+          <form id="b2b-lead-form">
+            <input type="text" name="name" placeholder="Full name" required />
+            <input type="email" name="email" placeholder="Work email (e.g. name@company.eu)" required />
+            <input type="text" name="company" placeholder="Company name" required />
+            <button type="submit" class="btn-dark" id="lead-submit-btn" style="background:#ffffff;color:#0f172a;">
+              Send My Cost Breakdown
+            </button>
+            <p style="font-size:0.75rem;color:#94a3b8;margin:8px 0 0;line-height:1.4;">
+              By submitting, you agree to our <a href="/privacy/" style="color:#5eead4;text-decoration:underline;">Privacy Policy</a> (GDPR compliant, 180-day retention).
+            </p>
+            <div class="form-msg" id="lead-form-msg" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Cost Tiers Comparison" style="margin-bottom: 36px;">
+      <h2>Typical EU Budget Tiers</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tier</th>
+              <th>Company Profile</th>
+              <th>Estimated Cost</th>
+              <th>Timeline</th>
+              <th>Typical Scope</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+        <tr>
+          <td><strong>DTC Brand</strong></td>
+          <td>&lt; 250 SKUs, woven QR labels</td>
+          <td><strong>€6,500 – €16,500</strong></td>
+          <td>4 – 8 weeks</td>
+          <td>ESPR data model, GS1 QR generation, storefront DPP landing &amp; JSON-LD</td>
+        </tr>
+      
+
+        <tr>
+          <td><strong>Mid-Market Apparel</strong></td>
+          <td>250 – 1,500 SKUs, multi-mill</td>
+          <td><strong>€18,000 – €38,000</strong></td>
+          <td>8 – 12 weeks</td>
+          <td>Supplier portal collection, batch QR export, ERP/Shopify integration</td>
+        </tr>
+      
+
+        <tr>
+          <td><strong>Enterprise Fashion</strong></td>
+          <td>1,500+ SKUs, EU omnichannel</td>
+          <td><strong>€40,000 – €65,000+</strong></td>
+          <td>12 – 18 weeks</td>
+          <td>Full PLM automation, Tier-2 traceability, NFC/QR carrier rollout</td>
+        </tr>
+      
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" style="margin:28px 0;border-left:4px solid var(--accent);background:var(--accent-soft);" aria-label="Next Step Tool">
+        <h2 style="font-size:1.15rem;margin-bottom:8px;">Next Step: Build a Free EU Digital Product Passport (ESPR)</h2>
+        <p style="margin:0 0 12px;color:var(--muted);font-size:0.95rem;">Generate a scannable GS1 Digital Link QR code and ESPR-ready JSON-LD passport for batteries, textiles, electronics, or furniture directly in your browser.</p>
+        <a href="https://jfdagency.com/en/dpp/" target="_blank" rel="noopener" style="font-weight:700;color:var(--accent);text-decoration:underline;">Open Free EU DPP Builder →</a>
+      </section>
+
+    <section class="card" style="margin-bottom:32px;" aria-label="Cost Drivers and Methodology">
+      <h2>Key Cost Drivers &amp; Optimization Tips</h2>
+      <p style="color:var(--muted);font-size:0.9rem;margin-top:0;">Last benchmark review: <strong>2026-11-30</strong> · Calibrated for EU Member State scope.</p>
+      <div style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:16px;">
+        <div>
+          <h3 style="font-size:1.02rem;margin:0 0 8px;">What Drives the Budget</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:0.92rem;"><li>Number of seasonal SKUs requiring unique GS1 Digital Link identifiers and care-label updates</li>
+<li>Collecting verified recycled-fiber percentages and chemical compliance data from non-EU mills</li>
+<li>Choice of physical carrier (printed/woven QR vs. NFC/RFID tags)</li></ul>
+        </div>
+        <div>
+          <h3 style="font-size:1.02rem;margin:0 0 8px;">How to Reduce Year-1 Costs</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:0.92rem;"><li>Start with GS1 Digital Link QR codes on existing care labels rather than costly NFC chips</li>
+<li>Standardize fiber and repairability attributes by fabric family instead of per-SKU manual entry</li>
+<li>Use lightweight JSON-LD passport templates before investing in enterprise PLM suites</li></ul>
+        </div>
+      </div>
+      <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border);">
+        <h3 style="font-size:1rem;margin:0 0 6px;">Official EU Regulatory References</h3>
+        <ul style="margin:0;padding-left:18px;font-size:0.9rem;"><li><a href="https://eur-lex.europa.eu/eli/reg/2024/1781/oj" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">Regulation (EU) 2024/1781 (ESPR) — EUR-Lex Official Text</a></li></ul>
+      </div>
+    </section>
+
+    <section aria-label="Frequently Asked Questions">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        
+        <details>
+          <summary>When does the EU Digital Product Passport become mandatory for textiles?</summary>
+          <p>Textiles and apparel are the top priority product group under the ESPR (EU) 2024/1781 working plan, with delegated acts rolling out mandatory DPP requirements in 2027–2028.</p>
+        </details>
+      
+
+        <details>
+          <summary>What data must a textile DPP include?</summary>
+          <p>Product GTIN/model ID, fiber composition and recycled content percentage, country of origin, EU economic operator details, care/repairability guidance, and end-of-life recycling instructions.</p>
+        </details>
+      
+
+        <details>
+          <summary>Can small fashion brands use standard QR codes for ESPR compliance?</summary>
+          <p>Yes. A scannable QR code encoding a GS1 Digital Link URL is the standard low-cost carrier accepted for apparel.</p>
+        </details>
+      
+
+        <details>
+          <summary>Does DPP replace EU GPSR disclosures on fashion product pages?</summary>
+          <p>No. DPP builds on top of GPSR (EU 2023/988) by adding circularity, traceability, and machine-readable JSON-LD data.</p>
+        </details>
+      
+      </div>
+    </section>
+
+    <section class="related-section" aria-label="Related EU Compliance Calculators">
+      <h2>Related EU Compliance Calculators</h2>
+      <div class="related-grid">
+        
+          <a href="/calculators/eu-battery-passport-dpp-cost-calculator/" class="related-card">
+            <div>
+              <span class="badge">EU Battery Reg 2023/1542</span>
+              <h3>EU Battery Passport (Feb 2027) Compliance Cost Calculator</h3>
+              <p>Estimate EU Battery Passport (Reg. 2023/1542) compliance costs for EV, LMT, and industrial batteries: carbon footprint, QR, and registry fees.</p>
+            </div>
+            <span class="dir-link">Open Calculator →</span>
+          </a>
+        
+
+          <a href="/calculators/nis2-compliance-cost-calculator-msp-saas/" class="related-card">
+            <div>
+              <span class="badge">Cybersecurity · NIS2 for MSPs &amp; SaaS</span>
+              <h3>NIS2 Compliance Cost Calculator for MSPs, IT &amp; B2B SaaS Providers</h3>
+              <p>Calculate NIS2 compliance costs for MSPs and SaaS vendors: 24h incident reporting, SOC monitoring, supply-chain security, and management audits.</p>
+            </div>
+            <span class="dir-link">Open Calculator →</span>
+          </a>
+        
+
+          <a href="/calculators/iso-27001-cost-calculator-saas-startups/" class="related-card">
+            <div>
+              <span class="badge">Security Certification · SaaS</span>
+              <h3>ISO 27001 Cost Calculator for EU SaaS Startups</h3>
+              <p>Estimate fast-track ISO/IEC 27001:2022 costs for seed and Series A EU SaaS startups, covering GRC automation, pentesting, and Stage 1-2 audit fees.</p>
+            </div>
+            <span class="dir-link">Open Calculator →</span>
+          </a>
+        
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+      <span>© 2026 TryJFD Agency · European B2B Compliance &amp; Ops Benchmarks</span>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;font-weight:600;">
+        <a href="https://jfdagency.com/en/nis2/" target="_blank" rel="noopener">NIS2 Vendor Pass</a>
+        <a href="https://jfdagency.com/en/gpsr/" target="_blank" rel="noopener">GPSR Generator</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/calculators/">Tool Directory</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var BASE_MIN = 7500;
+      var BASE_MAX = 16500;
+      var BASE_WEEKS_MIN = 4;
+      var BASE_WEEKS_MAX = 8;
+      var WEIGHTS = [0.35,0.4,0.25];
+      var SLUG = "eu-dpp-textile-fashion-cost-calculator";
+      var TITLE = "EU Digital Product Passport (DPP) Cost Calculator for Textiles & Fashion";
+
+      var selects = Array.prototype.slice.call(document.querySelectorAll('[data-calc-input]'));
+      var costEl = document.getElementById('res-cost');
+      var timeEl = document.getElementById('res-timeline');
+      var bdSoftEl = document.getElementById('bd-soft');
+      var bdAuditEl = document.getElementById('bd-audit');
+      var bdInternalEl = document.getElementById('bd-internal');
+
+      var currentEstimate = '';
+      var currentTimeline = '';
+      var currentSummary = '';
+
+      function formatEur(n) {
+        return '€' + Math.round(n).toLocaleString('en-IE');
+      }
+
+      function formatPartRange(minC, maxC, weight) {
+        var lo = Math.round((minC * weight) / 100) * 100;
+        var hi = Math.round((maxC * weight) / 100) * 100;
+        return formatEur(lo) + ' – ' + formatEur(hi);
+      }
+
+      function recalculate() {
+        var mult = 1;
+        var weeksAdd = 0;
+        var parts = [];
+
+        selects.forEach(function (sel) {
+          var opt = sel.options[sel.selectedIndex];
+          if (!opt) return;
+          mult *= parseFloat(opt.getAttribute('data-mult') || '1');
+          weeksAdd += parseFloat(opt.getAttribute('data-weeks') || '0');
+          parts.push(sel.getAttribute('data-label') + ': ' + opt.text);
+        });
+
+        var minCost = Math.max(1500, Math.round((BASE_MIN * mult) / 500) * 500);
+        var maxCost = Math.max(minCost + 2500, Math.round((BASE_MAX * mult) / 500) * 500);
+        var minWeeks = Math.max(2, Math.round(BASE_WEEKS_MIN + weeksAdd));
+        var maxWeeks = Math.max(minWeeks + 2, Math.round(BASE_WEEKS_MAX + weeksAdd));
+
+        currentEstimate = formatEur(minCost) + ' – ' + formatEur(maxCost);
+        currentTimeline = minWeeks + ' – ' + maxWeeks + ' weeks';
+        currentSummary = parts.join(' | ');
+
+        costEl.textContent = currentEstimate;
+        timeEl.textContent = 'Estimated timeline: ' + currentTimeline;
+
+        if (bdSoftEl) bdSoftEl.textContent = formatPartRange(minCost, maxCost, WEIGHTS[0] || 0.3);
+        if (bdAuditEl) bdAuditEl.textContent = formatPartRange(minCost, maxCost, WEIGHTS[1] || 0.45);
+        if (bdInternalEl) bdInternalEl.textContent = formatPartRange(minCost, maxCost, WEIGHTS[2] || 0.25);
+      }
+
+      selects.forEach(function (sel) {
+        sel.addEventListener('change', recalculate);
+      });
+      recalculate();
+
+      var leadForm = document.getElementById('b2b-lead-form');
+      var submitBtn = document.getElementById('lead-submit-btn');
+      var msgEl = document.getElementById('lead-form-msg');
+      var affiliateCta = document.getElementById('affiliate-cta');
+
+      function trackClick(slug, target) {
+        try {
+          var payload = JSON.stringify({ slug: slug, target: target });
+          if (navigator.sendBeacon) {
+            navigator.sendBeacon('https://jfdagency.com/calculators/api/click', new Blob([payload], { type: 'application/json' }));
+          } else {
+            fetch('https://jfdagency.com/calculators/api/click', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: payload,
+              keepalive: true,
+            }).catch(function () {});
+          }
+        } catch (_) {}
+      }
+
+      if (affiliateCta) {
+        affiliateCta.addEventListener('click', function (e) {
+          var affUrl = affiliateCta.getAttribute('data-affiliate-url');
+          var affPartner = affiliateCta.getAttribute('data-affiliate-partner');
+
+          if (affUrl) {
+            trackClick(SLUG, affPartner || affUrl);
+            return;
+          }
+
+          trackClick(SLUG, 'lead_form');
+          var box = document.getElementById('lead-form');
+          if (box) {
+            e.preventDefault();
+            box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            var firstInput = box.querySelector('input[name="name"]');
+            if (firstInput) setTimeout(function () { firstInput.focus(); }, 250);
+          }
+        });
+      }
+
+      if (leadForm) {
+        leadForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          msgEl.textContent = '';
+          msgEl.className = 'form-msg';
+
+          var name = leadForm.querySelector('input[name="name"]').value.trim();
+          var email = leadForm.querySelector('input[name="email"]').value.trim();
+          var company = leadForm.querySelector('input[name="company"]').value.trim();
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+            msgEl.textContent = 'Please enter a valid work email address.';
+            msgEl.className = 'form-msg err';
+            return;
+          }
+
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+
+          fetch('https://jfdagency.com/calculators/api/lead', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              url: window.location.origin + window.location.pathname,
+              calculator: SLUG + ' (' + TITLE + ')',
+              name: name,
+              email: email,
+              company: company,
+              estimate: currentEstimate,
+              timeline: currentTimeline,
+              details: currentSummary,
+            }),
+          })
+            .then(function (r) {
+              return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, data: d }; });
+            })
+            .then(function (res) {
+              if (!res.ok || !res.data.ok) {
+                throw new Error(res.data.error || 'Unable to submit request.');
+              }
+              msgEl.textContent = res.data.message || 'Request received! Check your inbox shortly.';
+              msgEl.className = 'form-msg ok';
+              leadForm.reset();
+            })
+            .catch(function (err) {
+              msgEl.textContent = err.message || 'Network error. Please try again.';
+              msgEl.className = 'form-msg err';
+            })
+            .finally(function () {
+              submitBtn.disabled = false;
+              submitBtn.textContent = 'Send My Cost Breakdown';
+            });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
