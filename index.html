@@ -3,22 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>JFD Agency | Apps Shopify, WooCommerce, GPSR y NIS2</title>
+    <title>JFD Agency | Consultoría de Ciberseguridad NIS2, Automatización IA y Software B2B</title>
     <meta
       name="description"
-      content="Estudio SaaS B2B para Shopify y WooCommerce: NIS2 Vendor Pass, SafeGuard GPSR EU, FeedGuard EU, ContaSync ES y extensiones Chrome gratuitas."
+      content="Auditamos tu empresa y aplicamos soluciones tecnológicas a medida: ciberseguridad operativa, cumplimiento NIS2, automatización con IA y ecosistema propio de software B2B."
     />
     <link rel="canonical" href="https://jfdagency.com/" />
     <link rel="alternate" hreflang="es" href="https://jfdagency.com/" />
     <link rel="alternate" hreflang="en" href="https://jfdagency.com/en/" />
     <link rel="alternate" hreflang="x-default" href="https://jfdagency.com/" />
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
-    <meta property="og:title" content="JFD Agency | Apps Shopify, WooCommerce, GPSR y NIS2" />
-    <meta property="og:description" content="Software de cumplimiento europeo (GPSR 2023/988, NIS2 Art. 21) y automatización para Shopify y WooCommerce." />
+    <meta property="og:title" content="JFD Agency | Consultoría de Ciberseguridad NIS2 y Automatización IA" />
+    <meta
+      property="og:description"
+      content="Auditamos tu empresa y aplicamos soluciones tecnológicas a medida en ciberseguridad operativa, cumplimiento NIS2, automatización con IA y software propio."
+    />
     <meta property="og:url" content="https://jfdagency.com/" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary" />
-    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <link rel="stylesheet" href="/assets/css/styles.css?v=20261225" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -29,7 +32,6 @@
             "url": "https://jfdagency.com/",
             "email": "soporte@tryjfdagency.com",
             "sameAs": [
-              "https://tryjfdagency.com/",
               "https://github.com/jusefek"
             ]
           },
@@ -43,9 +45,10 @@
             "name": "Soluciones SaaS y Compliance UE",
             "itemListElement": [
               { "@type": "SoftwareApplication", "position": 1, "name": "NIS2 Vendor Pass", "applicationCategory": "SecurityApplication", "url": "https://jfdagency.com/nis2/" },
-              { "@type": "SoftwareApplication", "position": 2, "name": "SafeGuard GPSR EU", "applicationCategory": "BusinessApplication", "url": "https://jfdagency.com/gpsr/" },
-              { "@type": "SoftwareApplication", "position": 3, "name": "FeedGuard EU", "applicationCategory": "BusinessApplication", "url": "https://apps.shopify.com/feedguard-eu" },
-              { "@type": "SoftwareApplication", "position": 4, "name": "ContaSync ES", "applicationCategory": "FinanceApplication", "url": "https://apps.shopify.com/contasync-es" }
+              { "@type": "SoftwareApplication", "position": 2, "name": "Hub de Orquestadores", "applicationCategory": "BusinessApplication", "url": "https://orquestadores.jfdagency.com" },
+              { "@type": "SoftwareApplication", "position": 3, "name": "SafeGuard GPSR EU", "applicationCategory": "BusinessApplication", "url": "https://jfdagency.com/safeguard-gpsr/" },
+              { "@type": "SoftwareApplication", "position": 4, "name": "FeedGuard EU", "applicationCategory": "BusinessApplication", "url": "https://apps.shopify.com/feedguard-eu" },
+              { "@type": "SoftwareApplication", "position": 5, "name": "ContaSync ES", "applicationCategory": "FinanceApplication", "url": "https://apps.shopify.com/contasync-es" }
             ]
           }
         ]
@@ -60,142 +63,184 @@
           <span>JFD Agency</span>
         </a>
         <nav class="nav-links">
-          <a href="#soluciones">Soluciones SaaS</a>
-          <a href="https://orquestadores.jfdagency.com" target="_blank" rel="noopener noreferrer">Orquestadores</a>
-          <a href="#extensiones">Extensiones Chrome</a>
-          <a href="/nis2/">NIS2 Vendor Pass</a>
-          <a href="/gpsr/">Generador GPSR Gratis</a>
-          <a href="/dpp/">SafeGuard DPP</a>
-          <a href="/ai-act/">SafeGuard AI Act</a>
-          <a href="#agencia">Servicios Agencia</a>
+          <a href="#metodo">Cómo trabajamos</a>
+          <a href="#clientes">Casos de éxito</a>
+          <a href="/nis2/">Escáner NIS2</a>
+          <details class="nav-dropdown">
+            <summary>Productos SaaS ▾</summary>
+            <div class="nav-dropdown-menu">
+              <div class="nav-dropdown-col">
+                <span class="nav-dropdown-title">Compliance &amp; B2B</span>
+                <a href="/nis2/">NIS2 Vendor Pass</a>
+                <a href="https://orquestadores.jfdagency.com" target="_blank" rel="noopener noreferrer">Hub de Orquestadores</a>
+                <a href="/ai-act/">SafeGuard AI Act</a>
+                <a href="/dpp/">SafeGuard DPP</a>
+                <a href="/calculators/">Calculadoras B2B UE</a>
+              </div>
+              <div class="nav-dropdown-col">
+                <span class="nav-dropdown-title">E-commerce &amp; Extensiones</span>
+                <a href="/safeguard-gpsr/">SafeGuard GPSR EU</a>
+                <a href="/gpsr/">Generador GPSR Gratis</a>
+                <a href="/feedguard-eu/">FeedGuard EU (Shopify)</a>
+                <a href="/contasync-es/">ContaSync ES (Shopify)</a>
+                <a href="#ecosistema-saas">Extensiones Chrome</a>
+              </div>
+            </div>
+          </details>
           <select id="home-lang" aria-label="Idioma" style="padding:6px 10px;border-radius:8px;border:1px solid var(--border);font-weight:600;">
             <option value="es" selected>ES</option>
             <option value="en">EN</option>
           </select>
-          <button type="button" class="btn btn-contact" data-open-contact="Proyecto a medida">Contactar</button>
+          <button type="button" class="btn btn-contact" data-open-contact="Diagnóstico 15 min">Diagnóstico 15 min</button>
         </nav>
       </div>
     </header>
 
     <section class="hero">
       <div class="container">
-        <span class="hero-badge">Estudio SaaS &amp; Agencia E-commerce</span>
-        <h1>Software de cumplimiento europeo y automatización para Shopify y WooCommerce</h1>
+        <span class="hero-badge">Consultoría Tecnológica · Ciberseguridad &amp; Automatización</span>
+        <h1>Auditamos tu empresa y aplicamos soluciones tecnológicas a medida</h1>
         <p>
-          Construimos apps ligeras, auditores y plugins para que comercios y agencias cumplan el
-          Reglamento (UE) 2023/988 (GPSR), la Directiva NIS2, optimicen sus feeds de Google/Meta y
-          automaticen la contabilidad española.
+          Analizamos primero tu seguridad técnica, cumplimiento normativo y procesos internos para
+          detectar riesgos o cuellos de botella, y después implementamos soluciones concretas:
+          ciberseguridad operativa (NIS2), automatización con IA o software propio.
         </p>
         <div class="hero-actions">
-          <a href="/nis2/" class="btn btn-emerald">Lanzar Escáner NIS2 Gratis</a>
-          <a href="/gpsr/" class="btn btn-outline">Usar Generador GPSR Gratis</a>
+          <a href="/nis2/" class="btn btn-emerald">Analizar mi dominio gratis (NIS2)</a>
+          <button type="button" class="btn btn-outline" data-open-contact="Diagnóstico 15 min">
+            Solicitar diagnóstico de 15 min
+          </button>
         </div>
+        <p class="hero-sublink">
+          ¿Buscas nuestras herramientas propias de cumplimiento o e-commerce?
+          <a href="#ecosistema-saas">Ver ecosistema SaaS →</a>
+        </p>
       </div>
     </section>
 
     <main>
-      <section id="soluciones" class="section">
+      <!-- 1. Cómo trabajamos -->
+      <section id="metodo" class="section">
         <div class="container">
           <div class="section-header">
-            <h2>Catálogo de Soluciones E-commerce y Compliance</h2>
-            <p>Apps nativas para Shopify App Store, plugins para WooCommerce y herramientas B2B.</p>
+            <h2>Cómo trabajamos</h2>
+            <p>Primero diagnosticamos con datos técnicos reales; después aplicamos la solución adecuada a tu operativa.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <div>
+                <span class="step-num">01</span>
+                <h3>Auditoría técnica y operativa</h3>
+                <p>
+                  Evaluamos la seguridad de tu dominio y correo (SPF, DKIM, DMARC, TLS y cabeceras),
+                  tu situación frente a normativas europeas (NIS2, IA, GPSR) y los procesos manuales
+                  que frenan a tu equipo.
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <span class="step-num">02</span>
+                <h3>Diagnóstico y hoja de ruta</h3>
+                <p>
+                  Te entregamos un plan de acción claro con prioridades técnicas y operativas,
+                  cuantificando impacto, plazos y qué piezas conviene resolver primero.
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <span class="step-num">03</span>
+                <h3>Implementación a medida</h3>
+                <p>
+                  Ejecutamos las mejoras técnicas: blindaje de dominio y cumplimiento NIS2,
+                  automatización de flujos con IA, conectores ERP o herramientas propias listas para
+                  producción.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Gancho técnico: Escáner NIS2 -->
+      <section class="section" style="padding-top: 0;">
+        <div class="container">
+          <div class="agency-banner">
+            <div>
+              <span class="pill pill-emerald" style="margin-bottom: 10px;">Diagnóstico gratuito en 15 segundos</span>
+              <h2>Comprueba el estado de seguridad de tu dominio con NIS2 Vendor Pass</h2>
+              <p>
+                Nuestro escáner analiza en vivo SPF, DKIM, DMARC, SSL/TLS, redirección HTTPS y
+                cabeceras de seguridad, y permite generar un Dossier Técnico NIS2 Art. 21 listo para
+                clientes y auditorías.
+              </p>
+            </div>
+            <div class="btn-row" style="flex-shrink: 0;">
+              <a href="/nis2/" class="btn btn-emerald">Lanzar Escáner NIS2 Gratis</a>
+              <a href="/nis2/#step2-card" class="btn btn-outline">Dossier Art. 21</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Empresas con las que trabajamos y casos reales -->
+      <section id="clientes" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Empresas con las que trabajamos y casos reales</h2>
+            <p>Proyectos reales en clientes e ingeniería propia aplicada a operaciones B2B.</p>
           </div>
 
           <div class="grid-2">
-            <article id="jfd-orquestadores" class="card card-featured">
+            <article class="card card-featured">
               <div>
-                <span class="pill pill-emerald">Nuevo · SaaS B2B para Distribuidores</span>
-                <h3>Hub de Orquestadores — Control de Tarifas y Márgenes</h3>
+                <span class="pill pill-emerald">Caso de éxito · Cliente</span>
+                <h3>Beta8 — Clínica de Psicología</h3>
                 <p>
-                  Sube tarifas de proveedor en CSV, Excel, PDF o correo y detecta en 5 segundos qué
-                  SKUs pierden margen mínimo. Ajusta tus PVP en la Bandeja de Aprobaciones y exporta
-                  en <strong>Excel (.xlsx) o CSV</strong> listo para tu ERP o tienda online
-                  (desde 29 €/mes).
+                  Auditoría técnica completa y mejora de <strong>seguridad de dominio y correo</strong>
+                  (autenticación DNS, protección anti-suplantación y endurecimiento técnico) combinada
+                  con arquitectura y optimización <strong>SEO</strong> orientada a visibilidad y
+                  captación orgánica.
                 </p>
-              </div>
-              <div class="btn-row">
-                <a href="https://orquestadores.jfdagency.com/demo" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">Probar Demo Sin Registro</a>
-                <a href="https://orquestadores.jfdagency.com/tarifas" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ver Detalle y Precios</a>
-              </div>
-            </article>
-
-            <article id="nis2-vendor-pass" class="card card-featured">
-              <div>
-                <span class="pill pill-emerald">Nuevo · Directiva (UE) 2022/2555 (NIS2)</span>
-                <h3>NIS2 Vendor Pass</h3>
-                <p>
-                  Escáner técnico gratuito en vivo para dominios B2B (SPF, DKIM, DMARC, SSL/TLS,
-                  redirección HTTPS y cabeceras) + autodeclaración NIS2 Art. 21 con emisión de
-                  <strong>Dossier Técnico PDF</strong> y <strong>Sello Público Verificado</strong>
-                  (129 €/año).
-                </p>
-              </div>
-              <div class="btn-row">
-                <a href="/nis2/" class="btn btn-emerald">Lanzar Escáner NIS2 Gratis</a>
-                <a href="/nis2/#step2-card" class="btn btn-outline">Generar Dossier Art. 21</a>
-              </div>
-            </article>
-
-            <article id="safeguard-gpsr" class="card card-featured">
-              <div>
-                <span class="pill pill-emerald">Destacado · Reglamento (UE) 2023/988</span>
-                <h3>SafeGuard GPSR EU</h3>
-                <p>
-                  Gestiona en 1 clic los datos de Fabricante, Persona Responsable en la UE (Art. 16),
-                  advertencias de seguridad y marcado CE por proveedor, marca o categoría, con bloque
-                  visual automático en ES, EN, DE y FR.
-                </p>
-
-                <div class="pro-box">
-                  <strong>Versión WooCommerce:</strong> Gratis hasta 25 productos por lote.
-                  <strong>Licencia Pro Anual — 39 €/año</strong> (productos y actualizaciones masivas
-                  ilimitadas). Tras el pago recibirás tu clave <code>SG-GPSR-PRO-XXXX-XXXX</code> para
-                  activarla en <em>WooCommerce → SafeGuard GPSR EU</em>.
+                <div class="client-meta">
+                  <span class="pill">Seguridad de dominio</span>
+                  <span class="pill">SEO Técnico</span>
+                  <span class="pill">Salud / Clínica</span>
                 </div>
               </div>
-
               <div class="btn-row">
-                <a href="https://apps.shopify.com/safeguard-gpsr-eu" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                  Instalar en Shopify (App Store)
-                </a>
-                <a href="/downloads/safeguard-gpsr-eu.zip" download class="btn btn-emerald">
-                  Descargar Plugin WooCommerce Gratis (.zip)
-                </a>
-                <a href="https://buy.stripe.com/aFaaEY4pM51J1K8gnS57W00" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                  Adquirir Licencia Pro Anual (39 €/año)
-                </a>
+                <button type="button" class="btn btn-outline" data-open-contact="Auditoría similar a Beta8">
+                  Solicitar auditoría similar
+                </button>
               </div>
             </article>
 
-            <article class="card">
+            <article id="jfd-orquestadores" class="card card-featured">
               <div>
-                <span class="pill">Shopify App</span>
-                <h3>FeedGuard EU</h3>
+                <span class="pill pill-emerald">Ingeniería propia · Automatización B2B</span>
+                <h3>Hub de Orquestadores — Automatización de Tarifas y Márgenes</h3>
                 <p>
-                  Auditoría y sincronización inteligente de catálogos Shopify hacia Google Merchant
-                  Center y Meta Catalog: corrige GTIN, marca, condición y atributos faltantes en lote.
+                  Ejemplo real de automatización aplicada: ingesta de tarifas de proveedores en
+                  <strong>CSV, Excel, PDF o correo</strong>, detección automática en 5 segundos de
+                  SKUs por debajo del margen mínimo y exportación limpia en Excel/CSV lista para ERP
+                  o tienda online.
                 </p>
+                <div class="client-meta">
+                  <span class="pill">Automatización IA</span>
+                  <span class="pill">Integración ERP</span>
+                  <span class="pill">Desde 29 €/mes</span>
+                </div>
               </div>
               <div class="btn-row">
-                <a href="https://apps.shopify.com/feedguard-eu" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                  Ver en Shopify App Store
+                <a href="https://orquestadores.jfdagency.com/demo" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">
+                  Probar Demo Sin Registro
                 </a>
-              </div>
-            </article>
-
-            <article class="card">
-              <div>
-                <span class="pill">Shopify App</span>
-                <h3>ContaSync ES</h3>
-                <p>
-                  Exportación contable adaptada a España (Holded, A3CON / Sage y Excel gestoría) con
-                  desglose automático por tipos de IVA (21 %, 10 %, 4 %), Canarias IGIC y UE B2B para
-                  el Modelo 303.
-                </p>
-              </div>
-              <div class="btn-row">
-                <a href="https://apps.shopify.com/contasync-es" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                  Ver en Shopify App Store
+                <a href="https://orquestadores.jfdagency.com/tarifas" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  Ver Detalle y Precios
                 </a>
               </div>
             </article>
@@ -203,41 +248,111 @@
         </div>
       </section>
 
-      <section id="extensiones" class="section" style="padding-top: 8px;">
+      <!-- 4. Ecosistema de Productos SaaS y E-commerce -->
+      <section id="ecosistema-saas" class="section" style="border-top: 1px solid var(--border); background: #ffffff;">
         <div class="container">
           <div class="section-header">
-            <h2>Extensiones Chrome Gratuitas</h2>
-            <p>Herramientas ligeras de auditoría instantánea sin coste de servidor ni permisos invasivos.</p>
+            <h2>Ecosistema de Productos Propios (SaaS y E-commerce)</h2>
+            <p>
+              No solo hacemos consultoría: desarrollamos y operamos nuestro propio software de
+              cumplimiento europeo, apps para Shopify/WooCommerce y herramientas gratuitas.
+            </p>
           </div>
 
-          <div class="grid-2">
-            <article class="card">
+          <p class="saas-subgroup-title">Cumplimiento Europeo y Herramientas B2B</p>
+          <div class="grid-3">
+            <article id="nis2-vendor-pass" class="card">
               <div>
-                <span class="pill pill-emerald">Chrome Manifest V3 · Gratis</span>
-                <h3>EU Store &amp; Pixel Auditor</h3>
+                <span class="pill pill-emerald">Directiva (UE) 2022/2555</span>
+                <h3>NIS2 Vendor Pass</h3>
                 <p>
-                  Detecta en 1 clic la plataforma (Shopify, WooCommerce, PrestaShop, Magento, Wix),
-                  píxeles activos (Meta, GA4/GTM, TikTok, Pinterest, Clarity) y semáforo de
-                  cumplimiento GPSR UE + enlaces legales.
+                  Escáner gratuito de dominio + autodeclaración NIS2 Art. 21 con Dossier Técnico PDF
+                  y Sello Público Verificado (129 €/año).
                 </p>
               </div>
               <div class="btn-row">
-                <a href="/gpsr/" class="btn btn-outline">Generar bloque GPSR gratis</a>
+                <a href="/nis2/" class="btn btn-primary">Abrir Escáner NIS2</a>
               </div>
             </article>
 
             <article class="card">
               <div>
-                <span class="pill">Chrome Extension · Gratis</span>
-                <h3>Theme &amp; App Detector for Shopify</h3>
+                <span class="pill pill-emerald">Reglamento (UE) 2024/1689</span>
+                <h3>SafeGuard AI Act</h3>
                 <p>
-                  Identifica al instante el tema activo, ID de plantilla y scripts de apps instaladas
-                  en cualquier tienda Shopify para agencias y consultores CRO.
+                  Kit de alfabetización IA Art. 4, clasificador de riesgo, aviso web Art. 50 e
+                  inventario de herramientas IA para cumplimiento en Europa.
                 </p>
               </div>
               <div class="btn-row">
-                <button type="button" class="btn btn-outline" data-open-contact="App Shopify">
-                  Solicitar acceso anticipado
+                <a href="/ai-act/" class="btn btn-primary">Ver SafeGuard AI Act</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <span class="pill pill-emerald">ESPR (UE) 2024/1781</span>
+                <h3>SafeGuard DPP &amp; Calculadoras UE</h3>
+                <p>
+                  Generador de Pasaporte Digital de Producto (QR GS1 + JSON-LD) y suite de 30
+                  calculadoras gratuitas de costes normativos europeos.
+                </p>
+              </div>
+              <div class="btn-row">
+                <a href="/dpp/" class="btn btn-primary">SafeGuard DPP</a>
+                <a href="/calculators/" class="btn btn-outline">30 Calculadoras</a>
+              </div>
+            </article>
+          </div>
+
+          <p class="saas-subgroup-title">Apps Shopify, WooCommerce y Extensiones Chrome</p>
+          <div class="grid-3">
+            <article id="safeguard-gpsr" class="card">
+              <div>
+                <span class="pill pill-emerald">Shopify &amp; WordPress.org · GPSR</span>
+                <h3>SafeGuard GPSR EU</h3>
+                <p>
+                  Cumplimiento Reglamento (UE) 2023/988: fabricante, Persona Responsable UE, marcado
+                  CE y bloque multiidioma (ES, EN, DE, FR). Edición Pro desde 39 €/año.
+                </p>
+              </div>
+              <div class="btn-row">
+                <a href="/safeguard-gpsr/" class="btn btn-primary">Ver producto</a>
+                <a href="https://wordpress.org/plugins/safeguard-gpsr-eu-for-woocommerce/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">WordPress.org</a>
+                <a href="/gpsr/" class="btn btn-outline">Generador gratis</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <span class="pill">Shopify Apps</span>
+                <h3>FeedGuard EU &amp; ContaSync ES</h3>
+                <p>
+                  <strong>FeedGuard EU:</strong> sincronización segura de stock/precios CSV/XML sin
+                  romper SEO. <strong>ContaSync ES:</strong> exportación contable española (IVA,
+                  IGIC, Modelo 303).
+                </p>
+              </div>
+              <div class="btn-row">
+                <a href="/feedguard-eu/" class="btn btn-primary">FeedGuard EU</a>
+                <a href="/contasync-es/" class="btn btn-outline">ContaSync ES</a>
+              </div>
+            </article>
+
+            <article id="extensiones" class="card">
+              <div>
+                <span class="pill">Chrome Extensions · Gratis</span>
+                <h3>Auditores Chrome Manifest V3</h3>
+                <p>
+                  <strong>EU Store &amp; Pixel Auditor</strong> (plataformas, píxeles y semáforo
+                  GPSR) y <strong>Theme &amp; App Detector for Shopify</strong> para auditorías en 1
+                  clic.
+                </p>
+              </div>
+              <div class="btn-row">
+                <a href="/gpsr/" class="btn btn-outline">Herramienta GPSR</a>
+                <button type="button" class="btn btn-outline" data-open-contact="Extensiones Chrome">
+                  Más información
                 </button>
               </div>
             </article>
@@ -245,18 +360,19 @@
         </div>
       </section>
 
+      <!-- 5. CTA Final -->
       <section id="agencia" class="section">
         <div class="container">
           <div class="agency-banner">
             <div>
-              <h2>Servicios de Agencia Shopify &amp; WooCommerce</h2>
+              <h2>¿Hablamos 15 minutos sobre tu empresa?</h2>
               <p>
-                Desarrollo de apps privadas a medida, migraciones sin pérdida de SEO, automatización
-                ERP/facturación y adecuación técnica integral a normativas europeas.
+                Revisamos juntos tu situación actual en ciberseguridad, cumplimiento normativo o
+                automatización de procesos y definimos el primer paso práctico sin compromiso.
               </p>
             </div>
-            <button type="button" class="btn btn-emerald" data-open-contact="Proyecto a medida">
-              Solicitar presupuesto
+            <button type="button" class="btn btn-emerald" data-open-contact="Diagnóstico 15 min">
+              Reservar diagnóstico (15 min)
             </button>
           </div>
         </div>
@@ -268,11 +384,13 @@
         <span>&copy; 2026 JFD Agency · Todos los derechos reservados.</span>
         <div class="footer-links">
           <a href="/nis2/">NIS2 Vendor Pass</a>
-          <a href="/gpsr/">Generador GPSR UE</a>
-          <a href="/calculators/" target="_blank" rel="noopener noreferrer">Calculadoras B2B UE</a>
+          <a href="/ai-act/">SafeGuard AI Act</a>
+          <a href="/dpp/">SafeGuard DPP</a>
+          <a href="/safeguard-gpsr/">SafeGuard GPSR</a>
+          <a href="/calculators/">Calculadoras B2B UE</a>
           <a href="/privacy/">Política de Privacidad</a>
           <a href="/terms/">Términos de Uso</a>
-          <a href="#" data-open-contact="Proyecto a medida">soporte@tryjfdagency.com</a>
+          <a href="#" data-open-contact="Diagnóstico 15 min">soporte@tryjfdagency.com</a>
         </div>
       </div>
     </footer>
