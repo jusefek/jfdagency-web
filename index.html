@@ -13,6 +13,12 @@
     <link rel="alternate" hreflang="en" href="https://jfdagency.com/en/" />
     <link rel="alternate" hreflang="x-default" href="https://jfdagency.com/" />
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
     <meta property="og:title" content="JFD Agency | Consultoría de Ciberseguridad NIS2 y Automatización IA" />
     <meta
       property="og:description"
@@ -21,7 +27,7 @@
     <meta property="og:url" content="https://jfdagency.com/" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary" />
-    <link rel="stylesheet" href="/assets/css/styles.css?v=20261225" />
+    <link rel="stylesheet" href="/assets/css/styles.css?v=20261225b" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -64,7 +70,7 @@
         </a>
         <nav class="nav-links">
           <a href="#metodo">Cómo trabajamos</a>
-          <a href="#clientes">Casos de éxito</a>
+          <a href="#casos">Casos de éxito</a>
           <a href="/nis2/">Escáner NIS2</a>
           <details class="nav-dropdown">
             <summary>Productos SaaS ▾</summary>
@@ -102,8 +108,8 @@
         <h1>Auditamos tu empresa y aplicamos soluciones tecnológicas a medida</h1>
         <p>
           Analizamos primero tu seguridad técnica, cumplimiento normativo y procesos internos para
-          detectar riesgos o cuellos de botella, y después implementamos soluciones concretas:
-          ciberseguridad operativa (NIS2), automatización con IA o software propio.
+          detectar riesgos o cuellos de botella, y después implementamos soluciones concretas en
+          ciberseguridad operativa, automatización con IA o desarrollo a medida.
         </p>
         <div class="hero-actions">
           <a href="/nis2/" class="btn btn-emerald">Analizar mi dominio gratis (NIS2)</a>
@@ -112,9 +118,14 @@
           </button>
         </div>
         <p class="hero-sublink">
-          ¿Buscas nuestras herramientas propias de cumplimiento o e-commerce?
+          ¿Buscas nuestras herramientas propias?
           <a href="#ecosistema-saas">Ver ecosistema SaaS →</a>
         </p>
+        <div class="hero-trust">
+          <span>Diagnóstico técnico en 15 segundos</span>
+          <span>Cumplimiento UE (NIS2 · AI Act · GPSR)</span>
+          <span>Software propio en producción</span>
+        </div>
       </div>
     </section>
 
@@ -124,7 +135,7 @@
         <div class="container">
           <div class="section-header">
             <h2>Cómo trabajamos</h2>
-            <p>Primero diagnosticamos con datos técnicos reales; después aplicamos la solución adecuada a tu operativa.</p>
+            <p>Primero diagnosticamos con datos técnicos reales; después ejecutamos la solución adecuada a tu operativa.</p>
           </div>
 
           <div class="grid-3">
@@ -133,9 +144,8 @@
                 <span class="step-num">01</span>
                 <h3>Auditoría técnica y operativa</h3>
                 <p>
-                  Evaluamos la seguridad de tu dominio y correo (SPF, DKIM, DMARC, TLS y cabeceras),
-                  tu situación frente a normativas europeas (NIS2, IA, GPSR) y los procesos manuales
-                  que frenan a tu equipo.
+                  Evaluamos la seguridad de dominio y correo (SPF, DKIM, DMARC, TLS), el estado de
+                  cumplimiento europeo y los procesos manuales que consumen tiempo.
                 </p>
               </div>
             </article>
@@ -146,7 +156,7 @@
                 <h3>Diagnóstico y hoja de ruta</h3>
                 <p>
                   Te entregamos un plan de acción claro con prioridades técnicas y operativas,
-                  cuantificando impacto, plazos y qué piezas conviene resolver primero.
+                  impacto esperado y pasos concretos.
                 </p>
               </div>
             </article>
@@ -156,9 +166,8 @@
                 <span class="step-num">03</span>
                 <h3>Implementación a medida</h3>
                 <p>
-                  Ejecutamos las mejoras técnicas: blindaje de dominio y cumplimiento NIS2,
-                  automatización de flujos con IA, conectores ERP o herramientas propias listas para
-                  producción.
+                  Ejecutamos las mejoras: blindaje de dominio y NIS2, automatización con IA,
+                  integraciones ERP o desarrollo de aplicaciones a medida.
                 </p>
               </div>
             </article>
@@ -166,45 +175,28 @@
         </div>
       </section>
 
-      <!-- 2. Gancho técnico: Escáner NIS2 -->
-      <section class="section" style="padding-top: 0;">
-        <div class="container">
-          <div class="agency-banner">
-            <div>
-              <span class="pill pill-emerald" style="margin-bottom: 10px;">Diagnóstico gratuito en 15 segundos</span>
-              <h2>Comprueba el estado de seguridad de tu dominio con NIS2 Vendor Pass</h2>
-              <p>
-                Nuestro escáner analiza en vivo SPF, DKIM, DMARC, SSL/TLS, redirección HTTPS y
-                cabeceras de seguridad, y permite generar un Dossier Técnico NIS2 Art. 21 listo para
-                clientes y auditorías.
-              </p>
-            </div>
-            <div class="btn-row" style="flex-shrink: 0;">
-              <a href="/nis2/" class="btn btn-emerald">Lanzar Escáner NIS2 Gratis</a>
-              <a href="/nis2/#step2-card" class="btn btn-outline">Dossier Art. 21</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 3. Empresas con las que trabajamos y casos reales -->
-      <section id="clientes" class="section">
+      <!-- 2. Casos de éxito -->
+      <section id="casos" class="section" style="padding-top: 8px;">
         <div class="container">
           <div class="section-header">
-            <h2>Empresas con las que trabajamos y casos reales</h2>
-            <p>Proyectos reales en clientes e ingeniería propia aplicada a operaciones B2B.</p>
+            <h2>Casos de éxito</h2>
+            <p>Empresas y equipos con los que hemos trabajado en seguridad, posicionamiento y desarrollo de software.</p>
           </div>
 
           <div class="grid-2">
-            <article class="card card-featured">
+            <article class="card case-card">
               <div>
-                <span class="pill pill-emerald">Caso de éxito · Cliente</span>
-                <h3>Beta8 — Clínica de Psicología</h3>
+                <div class="case-card-head">
+                  <div class="case-logo-wrap">
+                    <img src="/assets/img/beta8-logo.png" alt="Logo de Beta8 Center" width="120" height="44" />
+                  </div>
+                  <span class="pill pill-emerald">Seguridad &amp; SEO</span>
+                </div>
+                <h3>Beta8 Center — Clínica de Psicología</h3>
                 <p>
                   Auditoría técnica completa y mejora de <strong>seguridad de dominio y correo</strong>
-                  (autenticación DNS, protección anti-suplantación y endurecimiento técnico) combinada
-                  con arquitectura y optimización <strong>SEO</strong> orientada a visibilidad y
-                  captación orgánica.
+                  (autenticación DNS, protección anti-suplantación y endurecimiento técnico) junto
+                  con arquitectura y optimización <strong>SEO</strong> para visibilidad orgánica.
                 </p>
                 <div class="client-meta">
                   <span class="pill">Seguridad de dominio</span>
@@ -219,44 +211,86 @@
               </div>
             </article>
 
-            <article id="jfd-orquestadores" class="card card-featured">
+            <article class="card case-card">
               <div>
-                <span class="pill pill-emerald">Ingeniería propia · Automatización B2B</span>
-                <h3>Hub de Orquestadores — Automatización de Tarifas y Márgenes</h3>
+                <div class="case-card-head">
+                  <div class="case-logo-wrap">
+                    <img src="/assets/img/kromo-logo.png" alt="Logo de KROMO" width="44" height="44" />
+                  </div>
+                  <span class="pill pill-emerald">Desarrollo de App</span>
+                </div>
+                <h3>KROMO — Desarrollo de Aplicación</h3>
                 <p>
-                  Ejemplo real de automatización aplicada: ingesta de tarifas de proveedores en
-                  <strong>CSV, Excel, PDF o correo</strong>, detección automática en 5 segundos de
-                  SKUs por debajo del margen mínimo y exportación limpia en Excel/CSV lista para ERP
-                  o tienda online.
+                  Colaboración técnica directa <strong>junto al equipo de desarrolladores de
+                  KROMO</strong> en el desarrollo, puesta en producción y soporte legal/técnico de
+                  su aplicación.
                 </p>
                 <div class="client-meta">
-                  <span class="pill">Automatización IA</span>
-                  <span class="pill">Integración ERP</span>
-                  <span class="pill">Desde 29 €/mes</span>
+                  <span class="pill">Desarrollo de App</span>
+                  <span class="pill">Ingeniería conjunta</span>
+                  <span class="pill">Producto Digital</span>
                 </div>
               </div>
               <div class="btn-row">
-                <a href="https://orquestadores.jfdagency.com/demo" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">
-                  Probar Demo Sin Registro
-                </a>
-                <a href="https://orquestadores.jfdagency.com/tarifas" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                  Ver Detalle y Precios
-                </a>
+                <button type="button" class="btn btn-outline" data-open-contact="Desarrollo de App">
+                  Hablar sobre tu proyecto
+                </button>
               </div>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- 4. Ecosistema de Productos SaaS y E-commerce -->
+      <!-- 3. Gancho técnico: Escáner NIS2 -->
+      <section class="section" style="padding-top: 8px;">
+        <div class="container">
+          <div class="agency-banner">
+            <div>
+              <span class="pill pill-emerald" style="margin-bottom: 10px;">Diagnóstico gratuito en 15 segundos</span>
+              <h2>Comprueba el estado de seguridad de tu dominio con NIS2 Vendor Pass</h2>
+              <p>
+                Nuestro escáner analiza en vivo SPF, DKIM, DMARC, SSL/TLS, redirección HTTPS y
+                cabeceras de seguridad, y permite generar un Dossier Técnico NIS2 Art. 21.
+              </p>
+            </div>
+            <div class="btn-row" style="flex-shrink: 0;">
+              <a href="/nis2/" class="btn btn-emerald">Lanzar Escáner NIS2 Gratis</a>
+              <a href="/nis2/#step2-card" class="btn btn-outline">Dossier Art. 21</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Ecosistema de Productos Propios (SaaS y E-commerce) -->
       <section id="ecosistema-saas" class="section" style="border-top: 1px solid var(--border); background: #ffffff;">
         <div class="container">
           <div class="section-header">
             <h2>Ecosistema de Productos Propios (SaaS y E-commerce)</h2>
             <p>
-              No solo hacemos consultoría: desarrollamos y operamos nuestro propio software de
-              cumplimiento europeo, apps para Shopify/WooCommerce y herramientas gratuitas.
+              No solo hacemos consultoría: diseñamos y operamos nuestras propias herramientas de
+              automatización B2B, cumplimiento europeo y apps para Shopify y WooCommerce.
             </p>
+          </div>
+
+          <!-- Producto estrella de automatización B2B -->
+          <div id="jfd-orquestadores" class="featured-product-banner">
+            <div>
+              <span class="pill pill-emerald">Automatización B2B · Ingeniería propia</span>
+              <h3>Hub de Orquestadores — Control de Tarifas y Márgenes</h3>
+              <p>
+                Sube tarifas de proveedor en <strong>CSV, Excel, PDF o correo</strong>, detecta en 5
+                segundos qué SKUs pierden margen mínimo y exporta en Excel/CSV listo para tu ERP o
+                tienda online (desde 29 €/mes).
+              </p>
+            </div>
+            <div class="btn-row" style="flex-shrink: 0;">
+              <a href="https://orquestadores.jfdagency.com/demo" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">
+                Probar Demo Sin Registro
+              </a>
+              <a href="https://orquestadores.jfdagency.com/tarifas" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                Ver Detalle y Precios
+              </a>
+            </div>
           </div>
 
           <p class="saas-subgroup-title">Cumplimiento Europeo y Herramientas B2B</p>
